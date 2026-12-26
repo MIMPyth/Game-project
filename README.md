@@ -2,7 +2,7 @@
 
 A very simple black and white Pong game for two players, made with Python and pygame.
 
-Pong was my first programming project, in my first semester. This is a small, cleaned-up version of it.
+Pong was my first programming project, in my first semester. This is a small new version of it.
 
 ![Screenshot of the game](screenshot.png)
 
